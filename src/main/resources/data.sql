@@ -16,3 +16,12 @@ INSERT INTO pets (name, owner_id, type_id) VALUES ('Mulligan', 10, 5);
 INSERT INTO pets (name, owner_id, type_id) VALUES ('Freddy',   10, 4);
 INSERT INTO pets (name, owner_id, type_id) VALUES ('Lucky',    11, 2);
 INSERT INTO pets (name, owner_id, type_id) VALUES ('Sly',      12, 1);
+
+INSERT INTO owners (first_name, last_name, city, telephone)
+VALUES ('Carlos', 'Perez', 'Lima', '999111222');
+
+INSERT INTO owners (first_name, last_name, city, telephone)
+VALUES ('Ana', 'Lopez', 'Arequipa', '988777666');
+
+INSERT INTO owners (first_name, last_name, city, telephone)
+VALUES ('Luis', 'Perez', 'Cusco', '977555444');
